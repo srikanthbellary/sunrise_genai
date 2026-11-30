@@ -1,5 +1,18 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { formatPostDate, getAllPosts } from '@/lib/blog'
+import { BLOG_INDEX_DESCRIPTION, BLOG_INDEX_TITLE, socialCard } from '@/lib/site'
+
+export const metadata: Metadata = {
+  title: BLOG_INDEX_TITLE,
+  description: BLOG_INDEX_DESCRIPTION,
+  alternates: { canonical: '/blog/' },
+  ...socialCard({
+    title: BLOG_INDEX_TITLE,
+    description: BLOG_INDEX_DESCRIPTION,
+    url: '/blog/',
+  }),
+}
 
 export default function BlogIndexPage() {
   const posts = getAllPosts()

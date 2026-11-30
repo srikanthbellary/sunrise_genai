@@ -10,7 +10,6 @@ export const metadata: Metadata = {
   ...socialCard({
     title: NOT_FOUND_TITLE,
     description: NOT_FOUND_DESCRIPTION,
-    url: '/',
   }),
 }
 

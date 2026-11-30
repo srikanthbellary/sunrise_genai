@@ -86,7 +86,7 @@ export function socialImage(url: string = OG_IMAGE.url, alt: string = OG_IMAGE.a
 type SocialCardInput = {
   title: string
   description: string
-  url: string
+  url?: string
   type?: 'website' | 'article'
   publishedTime?: string
   image?: SocialImage
@@ -107,7 +107,7 @@ export function socialCard({
       type,
       locale: 'en_US',
       siteName: SITE_NAME,
-      url,
+      ...(url ? { url } : {}),
       ...(publishedTime ? { publishedTime } : {}),
       images: [
         {
