@@ -1,12 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { PUBLIC_CONTACT_EMAIL } from '@/lib/public-email'
-import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, organizationJsonLd, socialCard } from '@/lib/site'
+import { HOME_DESCRIPTION, HOME_TITLE, SITE_URL, organizationJsonLd } from '@/lib/site'
 import './globals.css'
-
-const HOME_OG_DESCRIPTION =
-  'Enterprise GenAI, built to run. Agents, retrieval, and data platforms in production, plus OpenStinger portable MCP agent memory and Ingre label scanning.'
-const HOME_TWITTER_DESCRIPTION =
-  'Enterprise GenAI, built to run. Agents, retrieval, and data platforms in production.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -25,19 +20,6 @@ export const metadata: Metadata = {
     'Sunrise Gen AI',
   ],
   authors: [{ name: 'Sunrise Gen AI LLC' }],
-  alternates: { canonical: '/' },
-  ...socialCard({
-    title: HOME_TITLE,
-    description: HOME_OG_DESCRIPTION,
-    url: '/',
-  }),
-  twitter: {
-    ...socialCard({
-      title: HOME_TITLE,
-      description: HOME_TWITTER_DESCRIPTION,
-      url: '/',
-    }).twitter,
-  },
   icons: {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -75,6 +57,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           as="font"
           type="font/woff2"
           crossOrigin="anonymous"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              'if(location.protocol==="http:"&&(location.hostname==="sunrisegenai.com"||location.hostname==="www.sunrisegenai.com"))location.replace("https://"+location.host+location.pathname+location.search+location.hash)',
+          }}
         />
       </head>
       <body>
