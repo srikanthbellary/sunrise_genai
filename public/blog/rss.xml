@@ -6,6 +6,13 @@
     <description>Production essays on agents, retrieval, and data platforms from Sunrise Gen AI.</description>
     <language>en-us</language>
     <item>
+      <title>The old system is the spec: how we verify an agent-written rewrite</title>
+      <link>https://sunrisegenai.com/blog/old-system-is-the-spec/</link>
+      <guid>https://sunrisegenai.com/blog/old-system-is-the-spec/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Agents can write a rewrite of a live service in days. Trusting it is the slow part. We make the running system the judge: shadow live traffic, compare at checkpoints, group differences by fingerprint, and give each kind of difference to one agent with a sandbox and a human gate.</description>
+    </item>
+    <item>
       <title>Five first-time users, none of them human</title>
       <link>https://sunrisegenai.com/blog/first-user-agent-qa/</link>
       <guid>https://sunrisegenai.com/blog/first-user-agent-qa/</guid>
