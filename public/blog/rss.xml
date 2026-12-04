@@ -6,6 +6,13 @@
     <description>Production essays on agents, retrieval, and data platforms from Sunrise Gen AI.</description>
     <language>en-us</language>
     <item>
+      <title>Bigger than memory: how we test SSD expert streaming before an agent depends on it</title>
+      <link>https://sunrisegenai.com/blog/local-moe-expert-streaming/</link>
+      <guid>https://sunrisegenai.com/blog/local-moe-expert-streaming/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Sparse mixture of experts models only use a small slice of their weights per token, so new engines keep the hot slice in memory and stream the rest from an NVMe drive. The idea is sound. Here is how it slows down, and the replay test we run before we move any agent job onto it.</description>
+    </item>
+    <item>
       <title>The old system is the spec: how we verify an agent-written rewrite</title>
       <link>https://sunrisegenai.com/blog/old-system-is-the-spec/</link>
       <guid>https://sunrisegenai.com/blog/old-system-is-the-spec/</guid>
