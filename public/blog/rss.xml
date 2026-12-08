@@ -6,6 +6,13 @@
     <description>Production essays on agents, retrieval, and data platforms from Sunrise Gen AI.</description>
     <language>en-us</language>
     <item>
+      <title>Every stage leaves a file: how we build agent-made video we can fix</title>
+      <link>https://sunrisegenai.com/blog/video-agent-stage-files/</link>
+      <guid>https://sunrisegenai.com/blog/video-agent-stage-files/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Video models are good at mood and single-shot motion and weak at frame-exact timing. So we have an agent build video as a chain of stages, each writing files we can check, diff and rerun on their own. Here is the layout, the check at each stage, and how a bad frame gets traced back to the one stage that made it.</description>
+    </item>
+    <item>
       <title>Bigger than memory: how we test SSD expert streaming before an agent depends on it</title>
       <link>https://sunrisegenai.com/blog/local-moe-expert-streaming/</link>
       <guid>https://sunrisegenai.com/blog/local-moe-expert-streaming/</guid>

@@ -15,8 +15,13 @@ export function generateStaticParams(): Params[] {
   ])
 }
 
-export function generateMetadata({ params }: { params: Params }): Metadata {
-  const post = getPost(params.slug)
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<Params>
+}): Promise<Metadata> {
+  const { slug } = await params
+  const post = getPost(slug)
   if (!post) return {}
 
   const canonical = `/blog/${post.slug}/`
@@ -38,11 +43,12 @@ export function generateMetadata({ params }: { params: Params }): Metadata {
   }
 }
 
-export default function BlogPostPage({ params }: { params: Params }) {
-  const post = getPost(params.slug)
+export default async function BlogPostPage({ params }: { params: Promise<Params> }) {
+  const { slug } = await params
+  const post = getPost(slug)
   if (!post) notFound()
 
-  if (isAliasSlug(params.slug)) {
+  if (isAliasSlug(slug)) {
     const href = `/blog/${post.slug}/`
     return (
       <>
