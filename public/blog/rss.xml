@@ -6,6 +6,13 @@
     <description>Production essays on agents, retrieval, and data platforms from Sunrise Gen AI.</description>
     <language>en-us</language>
     <item>
+      <title>Your newest user is a coding agent: how we test whether it can use what we ship</title>
+      <link>https://sunrisegenai.com/blog/agent-experience-evals/</link>
+      <guid>https://sunrisegenai.com/blog/agent-experience-evals/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>More and more of the people calling our APIs and reading our docs are coding agents working for someone. Unit tests do not tell you whether an agent reaches for the right call. Here is how we run agent experience evals at Sunrise: one real task, a pinned agent profile, repeated runs, a chained grade, and one change at a time.</description>
+    </item>
+    <item>
       <title>Every stage leaves a file: how we build agent-made video we can fix</title>
       <link>https://sunrisegenai.com/blog/video-agent-stage-files/</link>
       <guid>https://sunrisegenai.com/blog/video-agent-stage-files/</guid>
